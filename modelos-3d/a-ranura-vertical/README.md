@@ -91,6 +91,10 @@ En azul, a juego con el frontal, se ve de lejos sobre el cuerpo blanco.
 
 - [`carcasa_llaves_esp32.fs`](carcasa_llaves_esp32.fs): el modelo paramétrico
   (FeatureScript de Onshape). Todas las holguras son parámetros.
+- [`KEEEI-carcasa-A-colores.3mf`](KEEEI-carcasa-A-colores.3mf): las 6 piezas
+  montadas y con los colores de la instalada, para verla o enseñarla. El
+  frontal va en dos partes (placa azul y QR blanco); para imprimirlo con un
+  solo extrusor usa el STL y la pausa de arriba.
 - [`stl/`](stl): las 6 piezas listas para laminar, en posición de montaje
   (gíralas en el laminador).
 - [`detalles-tecnicos.md`](detalles-tecnicos.md): cotas, auditoría completa y
