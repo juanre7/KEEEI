@@ -23,14 +23,16 @@ aparte, tumbado, para que la ranura salga lisa y no haya que tender un puente de
 
 ## Las piezas
 
+Los colores son los de la que está instalada (foto del [README principal](../../README.es.md)).
+
 | | Pieza | Color | Cómo se imprime |
 |:-:|---|---|---|
-| 1 | Cuerpo | azul violeta | cara frontal sobre la cama |
-| 2 | Cartucho del mecanismo | negro | tumbado de lado, **con soportes** |
-| 3 | Frontal con el QR y los LED | blanco + negro | cara trasera sobre la cama; cambio a negro en la capa del QR |
-| 4 | Tapa trasera | negro | cara de la pared sobre la cama, **con soportes** |
+| 1 | Cuerpo | blanco | cara frontal sobre la cama |
+| 2 | Cartucho del mecanismo | blanco | tumbado de lado, **con soportes** |
+| 3 | Frontal con el QR y los LED | azul + blanco | cara trasera sobre la cama; cambio a blanco en la capa del QR |
+| 4 | Tapa trasera | blanco | cara de la pared sobre la cama, **con soportes** |
 | 5 | Empujador | blanco | de pie, sobre el extremo de la cola |
-| 6 | Flecha doble (meter / sacar) | blanco | plana |
+| 6 | Flecha doble (meter / sacar) | azul | plana |
 
 El modelo está pensado para no necesitar soportes: ninguna cara baja de 45° y
 ningún puente pasa de 10 mm, salvo el agujero del USB (13,5 mm). Aun así, la que
@@ -55,14 +57,14 @@ vez, haz lo mismo; las otras cuatro piezas no los necesitan.
 
 ### El QR en dos colores con un solo extrusor
 
-El frontal es una placa blanca de 1,6 mm y el QR sale encima en relieve de
+El frontal es una placa azul de 1,6 mm y el QR sale encima en relieve de
 0,6 mm. Basta con cambiar el filamento a mano una vez, cuando la placa ya está
 hecha. Con capas de 0,2 mm:
 
 | Capas | Altura | Qué se imprime | Filamento |
 |---|---|---|---|
-| 1 a 8 | 0 – 1,6 mm | la placa | blanco |
-| 9 a 11 | 1,6 – 2,2 mm | los cuadraditos del QR | negro |
+| 1 a 8 | 0 – 1,6 mm | la placa | azul |
+| 9 a 11 | 1,6 – 2,2 mm | los cuadraditos del QR | blanco |
 
 1. Lamina el frontal con la cara trasera sobre la cama y capas de 0,2 mm.
 2. Pon la pausa al principio de la **capa 9** (la que termina a **1,8 mm**):
@@ -72,17 +74,18 @@ hecha. Con capas de 0,2 mm:
      elige *Añadir pausa* (`M601`).
    - **Cura:** *Extensiones → Post-procesado → Modificar G-code → Añadir
      script → Pausa a altura*, en modo *capa* y capa **9** (o altura 1,8 mm).
-3. Cuando la impresora se pare y aparque el cabezal, saca el blanco con la
-   boquilla caliente, mete el negro y empuja hasta que salga negro limpio.
+3. Cuando la impresora se pare y aparque el cabezal, saca el azul con la
+   boquilla caliente, mete el blanco y empuja hasta que salga blanco limpio.
    Quita el hilo que cuelga de la boquilla con unas pinzas y reanuda.
 4. Antes de pegarlo, prueba el QR con el móvil.
 
-Mejor negro que azul galaxia: con la purpurina el contraste baja y al móvil le
-cuesta más leerlo. Si prefieres pegatina, desactiva *QR del canal en relieve*
+El QR queda en blanco sobre azul, al revés de lo habitual. Los móviles
+actuales lo leen bien; si alguno no, la combinación clásica es negro sobre
+blanco. Evita los filamentos con purpurina: bajan el contraste. Si prefieres pegatina, desactiva *QR del canal en relieve*
 en Onshape y la placa vuelve a llevar el rebaje de 30 mm.
 
 La flecha es otra pieza, así que puede ir del color que quieras sin pausas.
-Sobre el cuerpo azul violeta, en blanco se ve de lejos.
+En azul, a juego con el frontal, se ve de lejos sobre el cuerpo blanco.
 
 ## Archivos
 

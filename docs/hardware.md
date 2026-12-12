@@ -14,7 +14,7 @@ Todo va soldado en una perfboard de 40 × 50 mm, la que esperan las tres carcasa
 | 1 | LED rojo de 5 mm + resistencia | 150–220 Ω |
 | 4 | Insertos térmicos M3 (agujero de Ø 4 mm) | En las esquinas del cuerpo |
 | 4 | Tornillos M3 × 6 de cabeza alomada (ISO 7380) | Cierran la tapa; la cabeza cabe en su avellanado |
-| — | Filamento blanco, negro y azul violeta | PETG o PLA, boquilla de 0,4 mm |
+| — | Filamento blanco y azul | PETG o PLA, boquilla de 0,4 mm |
 | — | Un trozo de filamento de 1,75 mm | Pasadores para centrar las piezas pegadas |
 
 Cada carcasa añade su propia tornillería (pletina, tuercas de lastre...). Está
