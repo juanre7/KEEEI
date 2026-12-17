@@ -10,6 +10,7 @@
 #include "SensorManager.h"
 #include "LedManager.h"
 #include "TelegramManager.h"
+#include "WebManager.h"
 
 #define SENSOR_PIN 19
 #define GREEN_LED  25
@@ -169,6 +170,8 @@ void setup() {
         delay(5000);
         esp_restart();
     }
+
+    WebManager_init();
 }
 
 void loop() {
@@ -176,6 +179,7 @@ void loop() {
 
     sensor_evento_t evento;
     sensor_manager_check_event(&evento);
+    WebManager_set_state(evento.estado_actual);
     switch (s_estado){
         case INICIALIZANDO:
         {
