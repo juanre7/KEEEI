@@ -4,6 +4,7 @@
 #include <freertos/FreeRTOS.h>
 #include <freertos/task.h>
 #include <freertos/queue.h>
+#include <WiFi.h>
 #include <ArduinoOTA.h>
 #include <secrets.h>
 #include "SensorManager.h"
